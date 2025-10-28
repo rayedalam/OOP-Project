@@ -43,7 +43,7 @@ void Creature::printInfo() const {
   std::cout << "Creature - " << name;
   std::cout << "(Cost " << cost;
   std::cout << "): Creature Type=" << creatureTypeToString(type) << ", Attack=";
-  std::cout << attack << ", Defense=" << defense;
+  std::cout << attack << ", Defense=" << defense << std::endl;
 }
 
 int Creature::getAttack() const {

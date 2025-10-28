@@ -34,7 +34,7 @@ void Land::printInfo() const {
   // TODO: print land details in format:
   // "Land - <name> (Cost <cost>): <TypeName> land."
     std::cout << "Land - " << name << "(Cost " << cost << "): " 
-              << landTypeToString(landType) << " land.";
+              << landTypeToString(landType) << " land." << std::endl;
 }
 
 Land::LandType Land::getLandType() const {
