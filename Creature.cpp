@@ -40,10 +40,13 @@ void Creature::printInfo() const {
   // TODO: print creature details in format:
   // "Creature - <name> (Cost <cost>): Creature Type=<typeName>,
   // Attack=<attack>, Defense=<defense>"
-  std::cout << "Creature - " << name;
-  std::cout << "(Cost " << cost;
-  std::cout << "): Creature Type=" << creatureTypeToString(type) << ", Attack=";
-  std::cout << attack << ", Defense=" << defense << std::endl;
+  std::cout << "Creature - " << name
+            << " (Cost " << cost << "): "
+            << "Creature Type=" << creatureTypeToString(type)
+            << ", Attack=" << attack
+            << ", Defense=" << defense
+            << std::endl;  
+
 }
 
 int Creature::getAttack() const {
